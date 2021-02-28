@@ -2,7 +2,7 @@
 
 - `hbtop` là một công cụ giám sát HBase theo thời gian thực giống như câu lệnh `top` trong Unix. Nó có thể hiển thị các thông tin tóm lược như số Region/Namespace/Table/RegionServer. Với công cụ này, chúng ta có thể phân loại, lọc các số liệu mà ta mong muốn hiển thị. Ngoài ra, với tính năng Drill-down, ta có thể xem được Region nào đang 'nổi bật'.
 
-- `htop` xuất hiện trên hbase 2.1.7, 2.2.2 và 2.3.0.
+- `htop` xuất hiện trên hbase 2.1.7, 2.2.2 và các bản trên 2.3.0. (Đã thực hiện trên Bản 2.2.6)
 
 Để sử dụng `hbtop`, ta chạy lệnh sau:
 
